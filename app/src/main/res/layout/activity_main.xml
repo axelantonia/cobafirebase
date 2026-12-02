@@ -13,29 +13,23 @@
         android:id="@+id/etProvinsi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan Nama Provinsi"
-        android:inputType="text" />
+        android:hint="Masukkan Nama Provinsi" />
 
     <EditText
         android:id="@+id/etIbukota"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:hint="Masukkan Ibukota provinsi"
-        android:inputType="text" />
+        android:hint="Masukkan Ibukota provinsi" />
 
     <Button
-        android:id="@+id/btnSimpan"
+        android:id="@+id/btSimpan"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:text="Simpan Data"
-        android:textAllCaps="false" />
+        android:text="Simpan Data" />
 
     <ListView
-        android:id="@+id/listView"
+        android:id="@+id/lvData"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_marginTop="8dp" />
+        android:layout_height="match_parent" />
 
 </LinearLayout>
