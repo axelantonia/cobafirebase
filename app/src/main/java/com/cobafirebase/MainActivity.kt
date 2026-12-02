@@ -15,17 +15,17 @@ import com.google.firebase.firestore.firestore
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
+    var dataProvinsi = ArrayList<dtProvinsi>()
+    lateinit var lvAdapter: ArrayAdapter<dtProvinsi>
+    val db = Firebase.firestore
 
     override fun onCreate(savedInstanceState: Bundle?) {
-
-        var dataProvinsi = ArrayList<dtProvinsi>()
-        lateinit var lvAdapter: ArrayAdapter<dtProvinsi>
-
-        val db = Firebase.firestore
-
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_main)
+
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
